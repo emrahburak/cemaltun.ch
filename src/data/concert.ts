@@ -7,6 +7,12 @@ export interface ConcertVideo {
 
 export const concertVideos: ConcertVideo[] = [
   {
+    id: "echoes-a-haunting-melody",
+    embedId: "itKi-Vgn-0U",
+    title: "Echoes | A Haunting Melody | Piano, Cello & Female Voice",
+    descriptionKey: "videos.echoes_a_haunting_melody"
+  },
+  {
     id: "adagio-g-minor",
     embedId: "enyfURAbQns",
     title: "Adagio in G minor – Melancholic Violin Adagio",
