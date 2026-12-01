@@ -7,6 +7,12 @@ export interface ConcertVideo {
 
 export const concertVideos: ConcertVideo[] = [
   {
+    id: "requiem-for-gaza",
+    embedId: "urGTBfaCIEk",
+    title: "Requiem for Gaza | Adagio for Solo Cello & Orchestra | Cem Altun",
+    descriptionKey: "videos.requiem_for_gaza"
+  },
+  {
     id: "echoes-a-haunting-melody",
     embedId: "itKi-Vgn-0U",
     title: "Echoes | A Haunting Melody | Piano, Cello & Female Voice",
