@@ -7,6 +7,12 @@ export interface ConcertVideo {
 
 export const concertVideos: ConcertVideo[] = [
   {
+    id: "lost-theme-adagio-in-g-minor",
+    embedId: "oUOupj3yBSU",
+    title: "Lost Theme | Adagio in G minor | Oboe & String Orchestra | Cem Altun",
+    descriptionKey: "videos.lost_theme_adagio_in_g_minor"
+  },
+  {
     id: "requiem-for-gaza",
     embedId: "urGTBfaCIEk",
     title: "Requiem for Gaza | Adagio for Solo Cello & Orchestra | Cem Altun",
